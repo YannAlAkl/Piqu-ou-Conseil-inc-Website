@@ -233,14 +233,9 @@ body { font-size: 17px; }
    ========================================================== */
 
 /* Conteneur icône des cartes (était dans <style> du HTML) */
-.card-icon-bg { position: relative; aspect-ratio: 5/3; display: flex; align-items: center; justify-content: center; overflow: hidden; }
-.card-icon-bg img.card-icon { height: 52%; width: auto; max-width: 60%; object-fit: contain; transition: transform .3s ease; }
-.showcase-card:hover .card-icon-bg img.card-icon { transform: scale(1.06); }
-@media (max-width: 576px) { .card-icon-bg img.card-icon { height: 48%; } }
-
-/* Crédits icônes Flaticon (était dans <style> du HTML) */
-.icon-credits { font-size: 12px; color: #8a8a85; text-align: center; padding: 18px 0 6px; margin: 0; }
-.icon-credits a { color: #8a8a85; }
+.card-icon-bg { position: relative; aspect-ratio: 5/3; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 14% 8% 5%; }
+.portfolio .showcase-card .card-image.card-icon-bg img { width: 100%; height: 100%; max-width: none; object-fit: contain; object-position: center; mix-blend-mode: multiply; transition: transform .3s ease; }
+.portfolio .showcase-card:hover .card-image.card-icon-bg img { transform: scale(1.06); }
 
 /* Fonds colorés des cartes (remplacent les style= inline du HTML) */
 .bg-service-green   { background: #EEF5E8; }
@@ -256,7 +251,7 @@ body { font-size: 17px; }
 .footer .brand-section .logo img { height: 44px; width: auto; margin-right: 10px; }
 
 /* Surcharge spécificité : empêche main.css (.portfolio .showcase-card .card-image img) de déformer les icônes */
-.showcase-card .card-image img.card-icon { object-fit: contain !important; object-position: center !important; height: 52% !important; width: auto; max-width: 60%; }
+
 
 /* ----------------------------------------------------------
    Alignement des cartes

@@ -262,7 +262,7 @@
                 <div class="image-actions">
                   <a href="service-details.html" class="action-btn" aria-label="D&eacute;tails Socle de conformit&eacute;"><i class="bi bi-link-45deg"></i></a>
                 </div>
-                <span class="card-badge">Certifications</span>
+                <span class="card-badge" data-i18n="tags.standard">Standard</span>
               </div>
               <div class="card-body">
                 <div class="card-meta">
@@ -271,7 +271,7 @@
                 </div>
                 <h3 class="card-title" data-i18n="common.frameworks">Socle de conformité</h3>
                 <p class="card-text" data-i18n="services.frameworks.text">Accompagnement strat&eacute;gique et op&eacute;rationnel pour r&eacute;ussir vos certifications et r&eacute;pondre aux exigences r&eacute;glementaires.</p>
-                <div class="card-tags"><span class="tag">ISO 27001</span><span class="tag">CMMC</span><span class="tag">SOC 2</span></div>
+                <div class="card-tags"><span class="tag">ISO 27001</span><span class="tag">CMMC</span><span class="tag">SOC 2</span><span class="tag">NIST CSF</span><span class="tag">NIST SP 800-171</span><span class="tag">ITSP.10.171</span></div>
               </div>
             </article>
           </div><!-- End Service Card -->
@@ -367,7 +367,7 @@
                 <div class="image-actions">
                   <a href="service-details.html" class="action-btn" aria-label="D&eacute;tails Biens contr&ocirc;l&eacute;s et ITAR"><i class="bi bi-link-45deg"></i></a>
                 </div>
-                <span class="card-badge" data-i18n="tags.defence">D&eacute;fense</span>
+                <span class="card-badge" data-i18n="tags.defence">Secteur d&eacute;fense</span>
               </div>
               <div class="card-body">
                 <div class="card-meta">
@@ -397,7 +397,7 @@
                 </div>
                 <h3 class="card-title" data-i18n="pccc.title">Programme canadien de certification en cybers&eacute;curit&eacute; (PCCC)</h3>
                 <p class="card-text" data-i18n="services.pccc.text">Piqueou aide les fournisseurs &agrave; comprendre les exigences du PCCC et &agrave; prot&eacute;ger les renseignements sensibles.</p>
-                <div class="card-tags"><span class="tag">Canada</span><span class="tag">Certification</span><span class="tag" data-i18n="tags.federal_contracts">Contrats f&eacute;d&eacute;raux</span></div>
+                <div class="card-tags"><span class="tag">Canada</span><span class="tag" data-i18n="tags.standard">Standard</span><span class="tag" data-i18n="tags.federal_contracts">Contrats f&eacute;d&eacute;raux</span></div>
               </div>
             </article>
           </div><!-- End Service Card -->
@@ -409,7 +409,7 @@
                 <div class="image-actions">
                   <a href="service-details.html" class="action-btn" aria-label="D&eacute;tails Marchandises contr&ocirc;l&eacute;es"><i class="bi bi-link-45deg"></i></a>
                 </div>
-                <span class="card-badge" data-i18n="tags.defence">D&eacute;fense</span>
+                <span class="card-badge" data-i18n="tags.defence">Secteur d&eacute;fense</span>
               </div>
               <div class="card-body">
                 <div class="card-meta">
@@ -542,8 +542,9 @@
           <div class="filter-bar" data-aos="fade-down" data-aos-delay="150">
             <ul class="portfolio-filters isotope-filters">
               <li data-filter="*" class="filter-active" data-i18n="frameworks.filter_all">Tous les socles</li>
-              <li data-filter=".filter-securite" data-i18n="tags.infosec">Sécurité de l'information</li>
-              <li data-filter=".filter-defense" data-i18n="tags.defence">Défense</li>
+              <li data-filter=".filter-standard" data-i18n="tags.standard">Standard</li>
+              <li data-filter=".filter-accreditation" data-i18n="tags.accreditation">Accréditation</li>
+              <li data-filter=".filter-defense" data-i18n="tags.defence">Secteur défense</li>
               <li data-filter=".filter-vieprivee" data-i18n="tags.privacy">Vie privée</li>
               <li data-filter=".filter-international">International</li>
             </ul><!-- End Portfolio Filters -->
@@ -551,14 +552,14 @@
 
           <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="250">
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-securite filter-international">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-standard filter-accreditation">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-green">
                   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/ISO_and_IEC_logo_combined.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original">
                   <div class="image-actions">
                     <a href="service-details.html" class="action-btn" aria-label="Détails ISO 27001"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="tags.infosec">Sécurité de l'information</span>
+                  <span class="card-badge" data-i18n="tags.standard">Standard</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
@@ -572,14 +573,14 @@
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense filter-accreditation">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-neutral">
                   <img src="https://lmsolutionsllc.com/wp-content/uploads/2025/11/CMMC-Logo.webp " alt="Icône cyberdéfense — CMMC" class="card-icon" loading="lazy">
                   <div class="image-actions">
                     <a href="service-details.html" class="action-btn" aria-label="Détails CMMC"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="tags.defence">Défense</span>
+                  <span class="card-badge" data-i18n="tags.defence">Secteur défense</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
@@ -588,19 +589,19 @@
                   </div>
                   <h3 class="card-title">CMMC</h3>
                   <p class="card-text" data-i18n="frameworks.cmmc.text">Piqueou vous accompagne dans la satisfaction des exigences CMMC et la protection de vos informations sensibles.</p>
-                  <div class="card-tags"><span class="tag" data-i18n="tags.defence">D&eacute;fense</span><span class="tag">Audit</span><span class="tag" data-i18n="tags.compliance">Conformit&eacute;</span></div>
+                  <div class="card-tags"><span class="tag" data-i18n="tags.defence">Secteur d&eacute;fense</span><span class="tag">Audit</span><span class="tag" data-i18n="tags.compliance">Conformit&eacute;</span></div>
                 </div>
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-securite">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-standard">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-green">
                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6v3g9DfY6BvPibSM8M5KH3iQz8WB_O7hlx2MW8FBlIg&s=10" alt="Icône nuage sécurisé — SOC 2 Type II" class="card-icon" loading="lazy">
                   <div class="image-actions">
                     <a href="service-details.html" class="action-btn" aria-label="Détails SOC 2"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="tags.infosec">Sécurité de l'information</span>
+                  <span class="card-badge" data-i18n="tags.standard">Standard</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
@@ -635,7 +636,7 @@
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-international filter-securite">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-international">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-sky">
                   <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEeI1PGgPlmKNaS9Dsk6yqexX7CvHricz0on7jRNHQ_A&s=10" alt="Icône sécurité des réseaux — NIS2" class="card-icon" loading="lazy">
@@ -656,35 +657,35 @@
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense filter-international">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense filter-accreditation">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-coral">
-                  <img src="https://cdn-icons-png.flaticon.com/512/17840/17840313.png" alt="Icône contrôle d'accès — ITAR et biens contrôlés" class="card-icon" loading="lazy">
+                  <img src="https://cdn-icons-png.flaticon.com/512/17840/17840313.png" alt="Icône contrôle d'accès — Sécurité des contrats" class="card-icon" loading="lazy">
                   <div class="image-actions">
-                    <a href="service-details.html" class="action-btn" aria-label="Détails ITAR"><i class="bi bi-link-45deg"></i></a>
+                    <a href="service-details.html" class="action-btn" aria-label="Détails Sécurité des contrats"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="tags.defence">Défense</span>
+                  <span class="card-badge" data-i18n="tags.defence">Secteur défense</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
-                    <span class="meta-client"><i class="bi bi-box-seam"></i> <span data-i18n="frameworks.itar.meta">Contrôle des exportations</span></span>
-                    <span class="meta-date" data-i18n="frameworks.itar.date">É.-U.</span>
+                    <span class="meta-client"><i class="bi bi-file-earmark-lock"></i> <span data-i18n="frameworks.contract_security.meta">Gouvernement du Canada</span></span>
+                    <span class="meta-date" data-i18n="frameworks.contract_security.date">PSC</span>
                   </div>
-                  <h3 class="card-title" data-i18n="frameworks.itar.title">ITAR et biens contr&ocirc;l&eacute;s</h3>
-                  <p class="card-text" data-i18n="frameworks.itar.text">Piqueou vous accompagne dans vos d&eacute;marches pour obtenir les autorisations li&eacute;es aux r&eacute;glementations ITAR et biens contr&ocirc;l&eacute;s.</p>
-                  <div class="card-tags"><span class="tag" data-i18n="tags.controlled_goods">Biens contr&ocirc;l&eacute;s</span><span class="tag" data-i18n="tags.defence">D&eacute;fense</span></div>
+                  <h3 class="card-title" data-i18n="frameworks.contract_security.title">Sécurité des contrats</h3>
+                  <p class="card-text" data-i18n="frameworks.contract_security.text">Piqueou vous accompagne dans l'obtention des attestations de sécurité exigées pour les contrats gouvernementaux et la protection des renseignements protégés et classifiés.</p>
+                  <div class="card-tags"><span class="tag" data-i18n="tags.security_clearance">Attestation de sécurité</span><span class="tag">Canada</span></div>
                 </div>
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense filter-accreditation">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-blue">
                   <img src="https://www.crosemont.qc.ca/wp-content/uploads/2024/06/ICON_FC_MSR_shutterstock_1472495273_Site_En-tete.jpg" alt="Icône de certification de cybersécurité — PCCC" class="card-icon" loading="lazy">
                   <div class="image-actions">
                     <a href="service-details.html" class="action-btn" aria-label="Détails PCCC"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="pccc.badge">Accr&eacute;ditation</span>
+                  <span class="card-badge" data-i18n="tags.defence">Secteur d&eacute;fense</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
@@ -698,14 +699,14 @@
               </article>
             </div><!-- End Portfolio Item -->
 
-            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense">
+            <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-defense filter-accreditation">
               <article class="showcase-card">
                 <div class="card-image card-icon-bg bg-service-neutral">
                   <img src="https://cdn-icons-png.flaticon.com/512/17840/17840408.png" alt="Icône de marchandises contrôlées" class="card-icon" loading="lazy">
                   <div class="image-actions">
                     <a href="service-details.html" class="action-btn" aria-label="Détails Marchandises contrôlées"><i class="bi bi-link-45deg"></i></a>
                   </div>
-                  <span class="card-badge" data-i18n="frameworks.pmc.badge">Secteur D&eacute;fense</span>
+                  <span class="card-badge" data-i18n="tags.defence">Secteur d&eacute;fense</span>
                 </div>
                 <div class="card-body">
                   <div class="card-meta">
